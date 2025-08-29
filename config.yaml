@@ -1,6 +1,6 @@
 # --- Pipeline knobs ---
 keys:
-  openai_api_key: ${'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'}   
+  openai_api_key: ${'your_api_key'}   
 
 segment:
   target_len: 15          # seconds per chunk
