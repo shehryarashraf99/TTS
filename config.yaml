@@ -1,0 +1,17 @@
+# --- Pipeline knobs ---
+keys:
+  openai_api_key: ${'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'}   
+
+segment:
+  target_len: 15          # seconds per chunk
+  fade: 0.8               # cross-fade duration
+tts:
+  provider: openai
+  voice: onyx
+wav2lip:
+  checkpoint: checkpoints/wav2lip_gan.pth
+  device: cuda            # or cpu
+  batch_size: 2
+server:
+  port: 5000
+  max_content_length: 10_000
